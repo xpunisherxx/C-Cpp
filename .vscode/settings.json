@@ -1,0 +1,20 @@
+{
+    "files.associations": {
+        "02_pointer.C": "cpp",
+        "03_pointer_assign.C": "cpp",
+        "04_pointer_double.C": "cpp",
+        "05_addition_pointers.C": "cpp",
+        "06_sub_pointers.C": "cpp",
+        "increment.C": "cpp",
+        "07_increment.C": "cpp",
+        "08_problem.C": "cpp",
+        "09_pointer_String.C": "cpp",
+        "010_void_pointers.C": "cpp",
+        "00_basics.C": "cpp",
+        "012_null_pointer.C": "cpp",
+        "014_wild_pointer.C": "cpp",
+        "C_programming.C": "cpp",
+        "recursion.C": "cpp",
+        "factorail.C": "cpp"
+    }
+}
